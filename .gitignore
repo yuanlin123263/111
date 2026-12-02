@@ -1,0 +1,117 @@
+
+
+# ====================== 构建输出目录（体积最大的部分） ======================
+build/
+build_*/
+build-*/
+cmake-build-*/
+# PlatformIO 的依赖与构建缓存（含 Arduino core、各库源码）
+.pio/
+# 下位机 PC 端单测的构建目录（test/host/）
+build_host/
+
+# ====================== Qt / CMake 中间产物 ======================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CMakeUserPresets.json
+*.ninja
+.ninja_deps
+.ninja_log
+# ctest 的 LastTest.log 等测试产物
+Testing/
+# Qt Creator 的 clangd 索引缓存，动辄几百 MB
+.qtc_clangd/
+# 资源编译中间产物（build 目录之外的残留）
+.rcc/
+*_autogen/
+qmlcache/
+
+# ====================== qmake 时代缓存（项目历史遗留，保留以防万一） ======================
+.qmake.cache
+.qmake.stash
+Makefile*
+object_script.*
+*.prl
+
+# ====================== Qt Creator / IDE 个人配置 ======================
+# 每个人路径和工具链都不同，提交上去只会互相冲突
+*.pro.user
+*.pro.user.*
+*.qmlproject.user
+*.qmlproject.user.*
+*.qbs.user
+*.qbs.user.*
+CMakeLists.txt.user
+*.autosave
+
+# ====================== Qt 自动生成代码 ======================
+*.moc
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*_plugin_import.cpp
+*.qmlc
+*.jsc
+*.mjsc
+
+# ====================== 编译产物 ======================
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.so.*
+*.dylib
+*.app
+*.elf
+*.bin
+*.hex
+*.map
+
+# ====================== 调试 / 日志 ======================
+*.pch
+*.gch
+*.pdb
+*.ilk
+# 含 pio_vv.log 等串口/构建日志
+*.log
+*.dmp
+
+# ====================== PlatformIO / VS Code 本地状态 ======================
+# mqtt_esp32/.gitignore 里已单独忽略 .browse 数据库等，这里兜底
+mqttTest/tests/
+mqtt_esp32/test/
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+.vscode/
+
+# ====================== WorkBuddy / AI 工具的工作区数据 ======================
+# 内含临时文件、对话记忆、备份，属于本机状态，不该进版本库。
+# 若想把 .workbuddy/memory 的项目笔记一起提交，删掉下面这行即可。
+.workbuddy/
+mqttTest/.workbuddy-ai/memory/
+
+# ====================== 临时 / 备份 / 系统垃圾 ======================
+*.tmp
+*.bak
+*.orig
+*.rej
+*~
+.#*
+*.*#
+core
+tags
+Thumbs.db
+desktop.ini
+.DS_Store
+.directory
+
+
